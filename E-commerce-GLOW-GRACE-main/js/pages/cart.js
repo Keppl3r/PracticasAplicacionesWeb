@@ -79,7 +79,7 @@ function setupEventListeners() {
 
         }
     })
-
+        checkoutForm.addEventListener('submit', handleCheckout);
         modalCloseBtn.addEventListener('click', ()=>{
         modal.classList.remove('active');
         overlay.classList.remove('active');
